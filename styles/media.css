@@ -1,0 +1,139 @@
+@media (max-width: 1400px) {
+}
+
+@media (max-width: 1200px) {
+  .galley__images {
+    align-items: center;
+  }
+
+  .gallery__images_top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery__images_bottom img {
+    max-width: 540px;
+  }
+
+  .about__img img {
+    width: 100%;
+  }
+
+  .inner,
+  .car,
+  .gallery,
+  .about,
+  .footer__inner {
+    padding: 10px 30px;
+  }
+
+  .car {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .title {
+    font-size: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .list {
+    gap: 50px;
+  }
+
+  .title {
+    font-size: 80px;
+  }
+
+  .btn {
+    padding: 12px 60px;
+  }
+
+  .about {
+    margin-top: 60px;
+    margin-bottom: 60px;
+  }
+
+  .about__text {
+    margin-bottom: 60px;
+    font-size: 16px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .footer__links {
+    gap: 100px;
+  }
+
+  .car {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+}
+@media (max-width: 576px) {
+  .car__right img,
+  .gallery__images img {
+    width: 100%;
+  }
+  
+  .inner {
+    flex-direction: column;
+    padding: 30px 15px;
+    gap: 30px;
+  }
+  
+  .list {
+    gap: 20px;
+  }
+  
+  .content {
+    height: 500px;
+  }
+  
+  .title {
+    font-size: 60px;
+  }
+  
+  .car__title {
+    font-size: 28px;
+  }
+  
+  .car__text {
+    font-size: 17px;
+  }
+  
+  .about__title { 
+    font-size: 32px;
+  }
+  
+  .about__text {
+    font-size: 14px;
+  }
+  
+  .footer__links {
+    gap: 50px;
+  }
+  
+  
+  
+  
+  
+  
+  
+}
+
+@media (max-width: 390px) {
+}
+
+@media (max-width: 576px) {
+}
+
+@media (max-width: 390px) {
+}
